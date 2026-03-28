@@ -5,6 +5,9 @@ const GH_PAT = process.env.GH_PAT
 const USERNAME = 'Qoziwe'
 const REPO_NAMES = ['Eventum', 'AmadeusX', 'Domosphere', 'ChanForum', 'Morphora', 'Space']
 
+// Build-time debug: check if token is available
+console.log(`[github-server] GH_PAT available: ${!!GH_PAT} (length: ${GH_PAT?.length ?? 0})`)
+
 function githubHeaders() {
     const headers: Record<string, string> = {
         'Accept': 'application/vnd.github.v3+json',

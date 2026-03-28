@@ -1,7 +1,6 @@
 // Root layout for GitHub Portfolio
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
 import { AccessibilityProvider } from '@/components/accessibility-provider'
 import './globals.css'
 
@@ -94,7 +93,6 @@ export default function RootLayout({
         <AccessibilityProvider>
           {children}
         </AccessibilityProvider>
-        <Analytics />
       </body>
     </html>
   )
