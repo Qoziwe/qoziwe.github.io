@@ -19,7 +19,7 @@ import { AlertCircle, Github } from 'lucide-react'
 
 const REPO_NAMES = ['Eventum', 'AmadeusX', 'Domosphere', 'ChanForum', 'Morphora', 'Space']
 
-export interface DashboardData {
+interface DashboardData {
   user: GitHubUser | null
   repos: GitHubRepo[]
   readme: string | null
